@@ -1,0 +1,51 @@
+Semen|Semen 3 Roda|Baku|50000
+Semen|Semen Gresik 40kg|Semen Portland kemasan 40 kilogram|58000
+Semen|Semen Tiga Roda 40kg|Semen serbaguna kemasan 40 kilogram|60000
+Semen|Semen Padang 50kg|Semen Portland kemasan 50 kilogram|72000
+Semen|Semen Merah Putih 40kg|Semen untuk konstruksi bangunan|55000
+Semen|Semen Dynamix 40kg|Semen untuk pekerjaan konstruksi|57000
+Semen|Semen Gresik 50kg|Semen Portland kemasan 50 kilogram|75000
+Semen|Semen Rajawali 40kg|Semen untuk pasangan bata dan plester|53000
+Semen|Mortar Instan 40kg|Mortar instan untuk pemasangan bata|65000
+Semen|Semen Putih 1kg|Semen putih untuk pekerjaan finishing|18000
+Semen|Semen Putih 25kg|Semen putih untuk dekorasi dan finishing|160000
+Cat|Cat Dulux 1L|Cat tembok interior warna putih|85000
+Cat|Cat Nippon Paint 1L|Cat tembok interior warna krem|78000
+Cat|Cat Avian 1L|Cat kayu dan besi warna hitam|65000
+Cat|Cat Jotun 5L|Cat tembok eksterior tahan cuaca|420000
+Cat|Cat Propan 1L|Cat pelapis kayu transparan|95000
+Cat|Cat Mowilex 2.5L|Cat tembok interior warna biru|210000
+Cat|Cat No Drop 1kg|Cat pelapis anti bocor|68000
+Cat|Cat Avitex 5kg|Cat tembok interior warna putih|175000
+Cat|Cat Nippon Paint 5L|Cat tembok eksterior warna abu-abu|350000
+Cat|Cat Dasar 1L|Cat dasar tembok untuk persiapan pengecatan|55000
+Keramik|Keramik Putih 40x40|Keramik lantai warna putih doff|65000
+Keramik|Keramik Abu 40x40|Keramik lantai warna abu-abu|68000
+Keramik|Keramik Motif Kayu 60x60|Keramik lantai motif serat kayu|115000
+Keramik|Keramik Marmer 60x60|Keramik lantai motif marmer|125000
+Keramik|Keramik Hitam 40x40|Keramik lantai warna hitam|72000
+Keramik|Keramik Dinding 25x40|Keramik dinding kamar mandi|58000
+Keramik|Keramik Teras 40x40|Keramik khusus area teras anti licin|85000
+Keramik|Keramik Granit 60x60|Granit lantai warna krem|145000
+Keramik|Keramik Motif Batu 50x50|Keramik lantai motif batu alam|95000
+Keramik|Keramik Polos 30x30|Keramik lantai ukuran kecil warna putih|48000
+Sanitasi|Kloset Duduk|Kloset duduk keramik warna putih|850000
+Sanitasi|Kloset Jongkok|Kloset jongkok keramik warna putih|250000
+Sanitasi|Wastafel Gantung|Wastafel kamar mandi warna putih|350000
+Sanitasi|Shower Set|Paket shower kamar mandi|175000
+Sanitasi|Kran Air PVC|Kran air berbahan PVC|18000
+Sanitasi|Kran Air Stainless|Kran air berbahan stainless steel|65000
+Sanitasi|Floor Drain|Saringan pembuangan air lantai|25000
+Sanitasi|Bak Mandi Plastik|Bak penampung air berbahan plastik|125000
+Sanitasi|Selang Shower|Selang shower fleksibel|35000
+Sanitasi|Pipa PVC 4 Inch|Pipa saluran air PVC panjang 4 meter|95000
+Elektronik|Lampu LED 10W|Lampu LED hemat energi|25000
+Elektronik|Lampu LED 15W|Lampu LED untuk penerangan ruangan|35000
+Elektronik|Stop Kontak 2 Lubang|Stop kontak listrik dua lubang|30000
+Elektronik|Saklar Tunggal|Saklar lampu satu tombol|18000
+Elektronik|Kabel NYM 2x1.5|Kabel listrik panjang 10 meter|85000
+Elektronik|Kabel NYA 1.5mm|Kabel listrik tunggal panjang 10 meter|45000
+Elektronik|MCB 6A|Miniature Circuit Breaker 6 ampere|45000
+Elektronik|MCB 10A|Miniature Circuit Breaker 10 ampere|50000
+Elektronik|Fitting Lampu|Dudukan lampu berbahan plastik|12000
+Elektronik|Lampu Emergency|Lampu darurat isi ulang|95000
